@@ -1,0 +1,230 @@
+@import url('https://fonts.googleapis.com/css2?family=Amatic+SC:wght@400;700&family=Handlee&family=Indie+Flower&family=Quicksand:wght@300..700&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap');
+
+/* Geral */
+
+:root {
+    --violet-950: #1e1145;
+    --violet-900: #2e1a67;
+    --violet-800: #4c28b5;
+    --violet-700: #5b31d6;
+    --violet-600: #6c5ce7;
+    --violet-500: #8575fa;
+    --violet-400: #a295ff;
+    --violet-200: #d1caff;
+    --violet-50: #f4f2ff;
+    --violet-10-translucid: #f4f2ff80;
+
+    --dog-violet: #9200e7;
+
+    --slate-950: #0f111a;
+    --slate-900: #161925;
+    --slate-800: #1e2235;
+    --slate-700: #334155;
+    --slate-600: #475569;
+    --slate-500: #64748b;
+    --slate-400: #94a3b8;
+    --slate-300: #cbd5e1;
+    --slate-200: #e2e8f0;
+    --slate-100: #f8f9fa;
+    --slate-50: #f8fafc;
+
+    --cyan-500: #00d2d3;
+    --cyan-400: #00ecee;
+
+    --quicksand-preset: "Quicksand", "Roboto Condensed", Arial, Helvetica, sans-serif;
+    --roboto-condensed-preset: "Roboto Condensed", "Quicksand", Arial, Helvetica, sans-serif;
+    --handlee-preset: "Handlee", var(--quicksand-preset);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    width: 100vw;
+    height: auto;
+    min-height: 100vh;
+}
+
+body {
+    width: 100vw;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background-color: var(--slate-100);
+}
+
+a {
+    text-decoration: none;
+}
+
+
+/* Logo */
+
+.clear-logo-title {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    height: 3rem;
+    width: auto;
+}
+
+.clear-logo-title>.logo-logo {
+    height: 4.2rem;
+    width: auto;
+    margin-bottom: 0.5rem;
+}
+
+.clear-logo-title>.logo-title {
+    font-family: var(--quicksand-preset);
+    font-size: 2rem;
+    color: var(--slate-100);
+}
+
+.dark-logo-title {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 0.7rem;
+    height: 3rem;
+    width: auto;
+}
+
+.dark-logo-title>.logo-logo {
+    height: 3rem;
+    width: auto;
+    margin-bottom: 0.65rem;
+}
+
+.dark-logo-title>.logo-title {
+    font-family: var(--quicksand-preset);
+    font-size: 2rem;
+    color: var(--dog-violet);
+}
+
+
+/* Header */
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 999;
+
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    width: 100vw;
+    height: 6rem;
+    padding-top: 0.4rem;
+    background-color: var(--violet-600);
+}
+
+#nav-bar {
+    width: 30%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 10%;
+}
+
+.nav-bar-link {
+    font-family: var(--quicksand-preset);
+    color: var(--slate-100);
+}
+
+.logo-rede {
+    height: 2rem;
+}
+
+#redes-sociais {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    list-style: none;
+    gap: 0.4rem;
+}
+
+
+/* Footer */
+
+footer {
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: left;
+    width: 100vw;
+    height: 6rem;
+    padding-left: 5%;
+    margin-top: auto;
+    background-color: var(--violet-200);
+}
+
+#footer-list {
+    list-style: none;
+    font-family: var(--roboto-condensed-preset);
+    font-size: 0.8rem;
+}
+
+.footer-list-link {
+    color: var(--slate-700);
+}
+
+
+
+@media screen and (max-width: 688px) {
+    #redes-sociais {
+        display: none;
+    }
+
+    header {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        height: 8rem;
+        gap: 1rem;
+    }
+
+    #nav-bar {
+        width: 70%;
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: center;
+    }
+
+    footer {
+        padding-left: 10%;
+    }
+}
+
+@media screen and (max-width: 500px) {
+    .clear-logo-title {
+        transform: scale(0.85);
+    }
+    
+    .nav-bar-link {
+        font-family: var(--quicksand-preset);
+        font-size: 0.9rem;
+        color: var(--slate-100);
+    }
+    
+    header {
+        height: 7rem;
+        gap: 0.3rem;
+        padding-top: 0;
+    }
+}
+
+@media screen and (max-width: 354px) {
+    #nav-bar {
+        width: 80%;
+    }
+}

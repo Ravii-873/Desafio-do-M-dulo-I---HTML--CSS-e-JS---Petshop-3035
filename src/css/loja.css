@@ -1,0 +1,13 @@
+main {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    row-gap: 2rem;
+    column-gap: 1.7rem;
+    
+    align-items: stretch; 
+    align-content: start;
+    
+    padding: 3rem 5%;
+    flex-grow: 1;
+    background-color: var(--slate-100);
+}
